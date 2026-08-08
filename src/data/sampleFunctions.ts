@@ -1,0 +1,88 @@
+import { SampleFunction } from '../types';
+
+export const SAMPLE_FUNCTIONS: SampleFunction[] = [
+  {
+    id: 'quad-basic',
+    label: 'y = x²',
+    expr: 'x^2',
+    description: 'Parabol cơ bản đỉnh O(0,0)',
+    category: 'Đa thức',
+  },
+  {
+    id: 'cubic-basic',
+    label: 'y = x³',
+    expr: 'x^3',
+    description: 'Hàm số bậc ba điểm uốn O(0,0)',
+    category: 'Đa thức',
+  },
+  {
+    id: 'linear-1',
+    label: 'y = 2x + 1',
+    expr: '2*x + 1',
+    description: 'Đường thẳng đồng biến',
+    category: 'Đa thức',
+  },
+  {
+    id: 'quad-2',
+    label: 'y = x² - 4x + 3',
+    expr: 'x^2 - 4*x + 3',
+    description: 'Parabol có 2 nghiệm x = 1, x = 3',
+    category: 'Đa thức',
+  },
+  {
+    id: 'trig-sin',
+    label: 'y = sin(x)',
+    expr: 'sin(x)',
+    description: 'Sóng sin tuần hoàn chu kỳ 2π',
+    category: 'Lượng giác',
+  },
+  {
+    id: 'trig-cos',
+    label: 'y = cos(x)',
+    expr: 'cos(x)',
+    description: 'Sóng cos tuần hoàn chu kỳ 2π',
+    category: 'Lượng giác',
+  },
+  {
+    id: 'trig-tan',
+    label: 'y = tan(x)',
+    expr: 'tan(x)',
+    description: 'Hàm tan có tiệm cận đứng',
+    category: 'Lượng giác',
+  },
+  {
+    id: 'sqrt-x',
+    label: 'y = √x',
+    expr: 'sqrt(x)',
+    description: 'Hàm căn thức xác định x ≥ 0',
+    category: 'Căn thức / Phân thức',
+  },
+  {
+    id: 'hyperbola',
+    label: 'y = 1/x',
+    expr: '1/x',
+    description: 'Hypebol với 2 tiệm cận x=0 và y=0',
+    category: 'Căn thức / Phân thức',
+  },
+  {
+    id: 'abs-x',
+    label: 'y = |x|',
+    expr: 'abs(x)',
+    description: 'Hàm giá trị tuyệt đối hình chữ V',
+    category: 'Cơ bản',
+  },
+  {
+    id: 'exp-x',
+    label: 'y = e^x',
+    expr: 'exp(x)',
+    description: 'Hàm mũ cơ số e tăng nhanh',
+    category: 'Mũ / Logarit',
+  },
+  {
+    id: 'log-x',
+    label: 'y = ln(x)',
+    expr: 'log(x)',
+    description: 'Hàm logarit tự nhiên xác định x > 0',
+    category: 'Mũ / Logarit',
+  },
+];

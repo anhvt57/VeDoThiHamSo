@@ -1,0 +1,6 @@
+{
+  "name": "GRAPH LAB – MÔ PHỎNG ĐỒ THỊ HÀM SỐ",
+  "description": "Ứng dụng tương tác mô phỏng đồ thị hàm số y = f(x) trên hệ trục tọa độ Oxy dành cho học sinh THPT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
